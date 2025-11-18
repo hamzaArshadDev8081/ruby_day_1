@@ -1,0 +1,14 @@
+# OS junk files
+.DS_Store
+
+# Vim / editor swap files
+*.swp
+*.swo
+
+# Logs or temp files if you ever create them
+log/*
+tmp/*
+*.log
+
+# Any hidden temp files
+*.tmp
